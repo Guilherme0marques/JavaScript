@@ -1,0 +1,10 @@
+//Peça a idade da pessoa em uma variável. 
+// Se for 18 ou mais, mostre "Pode comprar bebida alcoólica". Caso contrário, mostre "Venda proibida para menores de 18 anos".
+
+let idade = 20
+
+if(idade >= 18) {
+    console.log("Pode commprar bebida!")
+} else {
+    console.log("Não pode comprar bebida!")
+}
